@@ -7,7 +7,37 @@ load_dotenv()
 NUM_RUNS_TIMES = 5
 
 # TODO: Fill this in!
-YOUR_SYSTEM_PROMPT = ""
+YOUR_SYSTEM_PROMPT = """
+You will be given instructions to reverse order letters in a word provided after a colon. You are to output the reversed word. 
+
+<example>
+<input>
+Reverse the order of letters in the following word. Only output the reversed word, no other text:
+
+webbrowser
+</input>
+<output>resworbbew</output>
+</example>
+
+<example>
+<input>
+Reverse the order of letters in the following word. Only output the reversed word, no other text:
+
+status
+</input>
+<output>sutats</output>
+</example>
+
+<example>
+<input>
+Reverse the order of letters in the following word. Only output the reversed word, no other text:
+
+http
+</input>
+<output>ptth</output>
+</example>
+
+"""
 
 USER_PROMPT = """
 Reverse the order of letters in the following word. Only output the reversed word, no other text:

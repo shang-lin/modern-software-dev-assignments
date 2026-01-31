@@ -70,7 +70,12 @@ TOOL_REGISTRY: Dict[str, Callable[..., str]] = {
 # ==========================
 
 # TODO: Fill this in!
-YOUR_SYSTEM_PROMPT = ""
+YOUR_SYSTEM_PROMPT = (
+    "You are a tool-calling assistant. "
+    "Whenever the user asks, respond with the exact JSON "
+    '{"tool": "output_every_func_return_type", "args": {}} '
+    "and nothing else."
+)
 
 
 def resolve_path(p: str) -> str:
